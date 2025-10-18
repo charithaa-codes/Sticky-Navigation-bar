@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elegant Sticky Navbar ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">GlowNav 🌼</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="section home">
+    <div class="content">
+      <h2>Welcome to GlowNav</h2>
+      <p>Where design meets elegance — explore our smooth, aesthetic navigation experience.</p>
+      <button>Explore More</button>
+    </div>
+  </section>
+
+  <section id="features" class="section features">
+    <h2>Features</h2>
+    <p>Responsive, sticky, animated — a navbar that stays classy at any scroll position.</p>
+  </section>
+
+  <section id="about" class="section about">
+    <h2>About Us</h2>
+    <p>
+      This project showcases how creative CSS, transitions, and position: sticky can work together to
+      create something functional yet visually captivating.
+    </p>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2>Contact</h2>
+    <p>Let’s collaborate and build something amazing 🌸</p>
+  </section>
+
+  <footer>
+    <p>© 2025 GlowNav | Crafted with 💛 by Somacharitha</p>
+  </footer>
+
+  <script>
+    // Add scroll shadow effect to navbar
+    window.addEventListener("scroll", () => {
+      const nav = document.querySelector(".navbar");
+      if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+      } else {
+        nav.classList.remove("scrolled");
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f8ede3, #f2c9a0);
+  color: #333;
+}
+
+/* Sticky Glass Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 80px;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1000;
+}
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #e39f4b;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #e39f4b;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Hero Section */
+.section {
+  padding: 100px 10%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.home {
+  background: linear-gradient(120deg, #f2c9a0, #e8e0d2);
+  color: #333;
+  text-align: center;
+}
+
+.home .content h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.home button {
+  background-color: #e39f4b;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  margin-top: 15px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.home button:hover {
+  background: #d98a2e;
+  transform: scale(1.05);
+}
+
+/* Other Sections */
+.features, .about, .contact {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 15px;
+  margin: 50px auto;
+  max-width: 900px;
+  padding: 60px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.features h2, .about h2, .contact h2 {
+  color: #d17b34;
+  margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.4);
+  font-size: 0.9rem;
+}
